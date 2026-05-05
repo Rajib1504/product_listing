@@ -75,7 +75,7 @@ const ProductCard = ({ product }) => {
       {/* ── Body ── */}
       <div className="p-5 flex flex-col flex-1">
         {/* Brand */}
-        <p className="text-[0.72rem] font-semibold text-orange-400/60 mb-1.5 uppercase tracking-wide">
+        <p className="text-[0.72rem] font-semibold text-orange-400/80 mb-1.5 uppercase tracking-wide">
           {brand}
         </p>
 
@@ -86,7 +86,7 @@ const ProductCard = ({ product }) => {
         </h3>
 
         {/* Description */}
-        <p className="text-[0.76rem] text-orange-200/30 line-clamp-2 leading-relaxed flex-1 mb-4">
+        <p className="text-[0.76rem] text-orange-200/60 line-clamp-2 leading-relaxed flex-1 mb-4">
           {description}
         </p>
 
@@ -119,7 +119,7 @@ const ProductCard = ({ product }) => {
           <span className="text-[0.72rem] font-semibold text-orange-300/50">
             {rating.toFixed(1)}
           </span>
-          <span className="text-[0.68rem] text-orange-200/20">· {stock} in stock</span>
+          <span className="text-[0.68rem] text-orange-200/45">· {stock} in stock</span>
         </div>
 
         {/* Price + CTA */}
@@ -129,7 +129,7 @@ const ProductCard = ({ product }) => {
               ${finalPrice}
             </div>
             {discountPercentage > 0 && (
-              <div className="text-[0.72rem] text-orange-200/30 line-through">
+              <div className="text-[0.72rem] text-orange-200/50 line-through">
                 ${price}
               </div>
             )}
